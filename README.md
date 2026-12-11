@@ -8,8 +8,8 @@ Look at the software number on the ECU or in the dump. The four digits after `EU
 
 | Software number | Model years | Use this file |
 | --- | --- | --- |
-| KM555EU2125xxx, KM557EU2125xxx | 2021 and later | `KM557EU2125101_300_TPI_Enhanced_v9_Claude_fable_52_2026-12-09.xdf` |
-| KM557EU2025001, KM557EU2025002 | 2020 | `KM557EU2025002_300_TPI_Enhanced_v9_Claude_fable_52_2026-12-09.xdf` |
+| KM555EU2125xxx, KM557EU2125xxx | 2021 and later | `KM557EU2125101_300_TPI_Enhanced_v0.1.0_Claude_fable_52_2026-12-09.xdf` |
+| KM557EU2025001, KM557EU2025002 | 2020 | `KM557EU2025002_300_TPI_Enhanced_v0.1.0_Claude_fable_52_2026-12-09.xdf` |
 
 `KM555` is the 250 and `KM557` is the 300.
 
@@ -29,3 +29,7 @@ No ECU dumps or tune files are included. You need your own dump from your own EC
 ## Related
 
 [OpenM3C](https://github.com/hardlinetek/OpenM3C) is the flasher for these ECUs.
+
+## Version numbers
+
+Release 0.1.0 is the same content as the internal development version v9. The change history inside each file's description still uses the internal v5 to v9 numbers.
